@@ -45,9 +45,8 @@ export const conference = {
       href: 'https://toyama-eng.connpass.com/event/411004/',
     },
     {
-      // 一般枠と学生枠で申し込み先が分かれるため、両方を載せたお知らせに送る
-      label: '懇親会 参加申し込み受付中',
-      href: '/news/2026-12-22/',
+      label: '🍻懇親会受付中🍻',
+      href: 'https://connpass.com/event/413813/',
     },
   ] as { label: string; href: string; note?: string }[],
 } as const;
